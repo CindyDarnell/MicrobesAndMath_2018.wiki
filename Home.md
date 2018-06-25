@@ -4,6 +4,7 @@
 * Dr. Amy Schmid, Duke University Associate Professor in Biology
 * Dr. Cindy Darnell, Postdoctoral Associate
 * Angie Vreugdenhil, Lab Manager and Technician
+* Cullen Roth, PhD Candidate
 * Rylee Hackley, PhD Candidate
 * Christy Flint, Micro World Investigation Lab Coordinator
 * Deb Bailey, Micro World Investigation Lab Co-coordinator
@@ -69,7 +70,23 @@ Now, subtract this amount from 50 ml to see how much fresh media we should add.
 
 ***
 
-## Part 3: Additional experiments
+## Part 3: Modeling growth
+
+### Getting started
+
+For this course, we will be using Jupyter notebooks and a version of python called Anaconda. Luckily Anaconda installs both Jupyter notebooks  and Python as defaults! For running Jupyter notebooks where we will evaluate python code and make figures, we will also need an internet browser such as Google Chrome (as long as it's not Internet Explorer). If needed, please download Google Chrome. 
+
+Download Anaconda [here](https://www.continuum.io/downloads)
+
+For your system (i.e. Windows or Mac OS) download the appropriate version of Anaconda. Click the tab with your system name (the webpage should do this for you). Scroll down the page for a blue button on the right hand side and download the graphical installer of Python 2.7 
+After downloading the graphical installer of Python 2.7, run the installer and follow its directions. 
+Anaconda (Python 2.7) along with Jupyter notebooks should now be installed on your computer. 
+
+Optional: [Intro to Jupyter notebooks guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html)
+
+***
+
+## Part 4: Additional experiments
 
 ### Measuring migration
 
