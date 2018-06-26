@@ -84,7 +84,7 @@ Anaconda (Python 2.7) along with Jupyter notebooks should now be installed on yo
 
 Optional: [Intro to Jupyter notebooks guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html)
 
-Literature: [Paper on microbial growth modeling](https://github.com/CindyDarnell/MicrobesAndMath_2018/blob/master/Zwittering.pdf)
+Literature: [Paper on microbial growth modeling](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Zwittering.pdf)
 
 ***
 
