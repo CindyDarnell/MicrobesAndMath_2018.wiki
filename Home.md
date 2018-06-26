@@ -146,6 +146,7 @@ These are the Crosscutting Concepts:
 
 ### Online learning from Genetic Science Learning Center
 learn.genetics.utah.edu
+
 teach.genetics.utah.edu
 
 ### Online textbooks from OpenStax - search for more subjects!
