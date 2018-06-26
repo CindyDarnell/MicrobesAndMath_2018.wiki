@@ -111,3 +111,51 @@ Everything you need to make growth medium from the grocery store
 ***
 
 ## Part 4: Conclusions and feedback
+
+### NC public schools scientific literacy goals
+
+* Find or determine answers to questions derived from everyday experiences.
+* Describe, explain, and predict natural phenomena.
+* Understand articles about science.
+* Engage in non-technical conversation about the validity of conclusions.
+* Identify scientific issues underlying national and local decisions.
+* Pose explanations based on evidence derived from one's own work.
+
+The Science and Engineering Practices are:
+* Asking questions and defining problems
+* Developing and using models
+* Planning and carrying out investigations
+* Analyzing and interpreting data
+* Using mathematics and computational thinking
+* Constructing explanations and designing solutions
+* Engaging in argument from evidence
+* Obtaining, evaluating and communicating information
+
+These are the Crosscutting Concepts:
+* Patterns
+* Cause and effect: Mechanism and explanation
+* Scale, proportion and quantity
+* System and system models
+* Energy and Matter: Flows, cycles, and conservation
+* Structure and function
+* Stability and change
+
+***
+
+## Extras
+
+### Online learning from Genetic Science Learning Center
+learn.genetics.utah.edu
+teach.genetics.utah.edu
+
+### Online textbooks from OpenStax - search for more subjects!
+[Microbiology](https://cnx.org/contents/5CvTdmJL@5.3:rFziotaH@4/Introduction)
+[Genetics and Evolution](https://cnx.org/contents/PhcFUBru@2.39:QhGQhr4x@7/Biological-Molecules)
+
+### Teaching Resources for Microbiology
+http://microbiologyonline.org/teachers/resources
+
+### Courses from MIT OPEN Courseware
+[Antibiotic resistance](https://ocw.mit.edu/courses/biology/7-345-the-war-on-superbugs-antibiotic-development-and-the-emergence-of-drug-resistant-bacteria-fall-2015/)
+[Surviving extreme conditions](https://ocw.mit.edu/courses/biology/7-345-survival-in-extreme-conditions-the-bacterial-stress-response-fall-2010/)
+[Virus-Host interactions](https://ocw.mit.edu/courses/biology/7-346-virus-host-interactions-in-infectious-diseases-spring-2013/)
