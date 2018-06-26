@@ -112,8 +112,8 @@ Everything you need to make growth medium from the grocery store
 
 ## Part 4: Conclusions and feedback
 
-### NC public schools scientific literacy goals
-
+### NC public schools scientific literacy goals 
+[link](http://www.ncpublicschools.org/curriculum/science/)<br />
 * Find or determine answers to questions derived from everyday experiences.
 * Describe, explain, and predict natural phenomena.
 * Understand articles about science.
@@ -121,7 +121,7 @@ Everything you need to make growth medium from the grocery store
 * Identify scientific issues underlying national and local decisions.
 * Pose explanations based on evidence derived from one's own work.
 
-The Science and Engineering Practices are:
+**Science and Engineering Practices**
 * Asking questions and defining problems
 * Developing and using models
 * Planning and carrying out investigations
@@ -131,7 +131,7 @@ The Science and Engineering Practices are:
 * Engaging in argument from evidence
 * Obtaining, evaluating and communicating information
 
-These are the Crosscutting Concepts:
+**Crosscutting Concepts**
 * Patterns
 * Cause and effect: Mechanism and explanation
 * Scale, proportion and quantity
