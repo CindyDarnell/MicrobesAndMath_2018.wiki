@@ -156,8 +156,8 @@ Everything you need to make growth medium from the grocery store
 http://microbiologyonline.org/teachers/resources
 
 ### Courses from MIT OPEN Courseware
-[Antibiotic resistance](https://ocw.mit.edu/courses/biology/7-345-the-war-on-superbugs-antibiotic-development-and-the-emergence-of-drug-resistant-bacteria-fall-2015/)
-[Surviving extreme conditions](https://ocw.mit.edu/courses/biology/7-345-survival-in-extreme-conditions-the-bacterial-stress-response-fall-2010/)
+[Antibiotic resistance](https://ocw.mit.edu/courses/biology/7-345-the-war-on-superbugs-antibiotic-development-and-the-emergence-of-drug-resistant-bacteria-fall-2015/)<br />
+[Surviving extreme conditions](https://ocw.mit.edu/courses/biology/7-345-survival-in-extreme-conditions-the-bacterial-stress-response-fall-2010/)<br />
 [Virus-Host interactions](https://ocw.mit.edu/courses/biology/7-346-virus-host-interactions-in-infectious-diseases-spring-2013/)
 
 ### Fun stuff
