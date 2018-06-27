@@ -159,3 +159,7 @@ http://microbiologyonline.org/teachers/resources
 [Antibiotic resistance](https://ocw.mit.edu/courses/biology/7-345-the-war-on-superbugs-antibiotic-development-and-the-emergence-of-drug-resistant-bacteria-fall-2015/)
 [Surviving extreme conditions](https://ocw.mit.edu/courses/biology/7-345-survival-in-extreme-conditions-the-bacterial-stress-response-fall-2010/)
 [Virus-Host interactions](https://ocw.mit.edu/courses/biology/7-346-virus-host-interactions-in-infectious-diseases-spring-2013/)
+
+### Fun stuff
+[The scale of the universe](http://htwins.net/scale2/)<br />
+[Biology parody songs](https://www.youtube.com/playlist?list=PLrPhCtnQNkWZZofdSPtQBwS-tnAtCjJif)
