@@ -149,7 +149,7 @@ Everything you need to make growth medium from the grocery store
 [teach.genetics.utah.edu](teach.genetics.utah.edu)
 
 ### Online textbooks from OpenStax - search for more subjects!
-[Microbiology](https://cnx.org/contents/5CvTdmJL@5.3:rFziotaH@4/Introduction)
+[Microbiology](https://cnx.org/contents/5CvTdmJL@5.3:rFziotaH@4/Introduction)<br />
 [Genetics and Evolution](https://cnx.org/contents/PhcFUBru@2.39:QhGQhr4x@7/Biological-Molecules)
 
 ### Teaching Resources for Microbiology
