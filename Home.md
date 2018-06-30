@@ -3,7 +3,7 @@
 ## Instructors
 * Dr. Amy Schmid, Duke University Associate Professor in Biology
 * Dr. Cindy Darnell, Postdoctoral Associate
-* Angie Vreugdenhil, Lab Manager and Technician
+* Angie Vreugdenhil, Research Associate and Lab Manager
 * Cullen Roth, PhD Candidate
 * Rylee Hackley, PhD Candidate
 * Christy Flint, Micro World Investigation Lab Coordinator
