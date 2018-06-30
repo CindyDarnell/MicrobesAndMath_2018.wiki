@@ -53,7 +53,7 @@ Hypothesis:
 
 **Diluting cultures**
 
-We are going to calculate how to get our cultures to specific OD600. The formula to remember is **C1V1=C2V2**. C is concentration (or absorbance, in our case) and V is volume. We want 50 ml of culture with an OD600 of 0.1. How much of our original culture do we want?
+We are going to calculate how to get our cultures to specific OD600. The formula to remember is **C1V1=C2V2**. C is concentration (or absorbance, in our case) and V is volume. We want 25 ml of culture with an OD600 of 0.1. How much of our original culture do we want?
 Now, subtract this amount from 25 ml to see how much fresh media we should add.
 
 1. Pipette the amount of fresh media into a flask.
