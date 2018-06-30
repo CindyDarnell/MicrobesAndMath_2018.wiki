@@ -26,11 +26,11 @@
 ***
 
 ## Part 1: Introduction
-* Links to slides will be here
+* [Link to introduction slides](https://drive.google.com/file/d/1_0TRtHEm7nph3pRFnMeC8W18iVHW17XZ/view?usp=sharing)
 
 ***
 
-## Part 2: _Haloferax volcanii_ growth curve
+## Part 2: _Haloferax_ growth curve
 
 * Links to data will be here
 
@@ -54,7 +54,7 @@ Hypothesis:
 **Diluting cultures**
 
 We are going to calculate how to get our cultures to specific OD600. The formula to remember is **C1V1=C2V2**. C is concentration (or absorbance, in our case) and V is volume. We want 50 ml of culture with an OD600 of 0.1. How much of our original culture do we want?
-Now, subtract this amount from 50 ml to see how much fresh media we should add.
+Now, subtract this amount from 25 ml to see how much fresh media we should add.
 
 1. Pipette the amount of fresh media into a flask.
 2. Pipette the amount of original culture into tube.
