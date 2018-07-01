@@ -184,6 +184,7 @@ https://rstudio.com/resources/cheatsheets <br />
 https://openstax.com  Great for troubleshooting! <br />
 http://www.statisticshowto.com/ <br />
 https://www.graphpad.com/quickcalcs/ <br />
+https://www.datacamp.com/ <br />
 
 ### Data Visualization
 https://datavizcatalogue.com/ <br >
