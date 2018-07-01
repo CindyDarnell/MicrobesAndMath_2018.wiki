@@ -167,7 +167,7 @@ Everything you need to make growth medium from the grocery store <br />
 http://microbiologyonline.org/teachers/resources <br />
 https://asm.org/index.php/in-the-classroom#teaching
 
-###Teaching Resources for R <br />
+### Teaching Resources for R <br />
 https://swirlstats.com <br />
 https://rstudio.com/resources/cheatsheets <br />
 https://openstax.com  Great for troubleshooting!
