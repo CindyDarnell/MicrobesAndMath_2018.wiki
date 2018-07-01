@@ -66,7 +66,10 @@ Now, subtract this amount from 25 ml to see how much fresh media we should add.
 1. Remove 1 ml from culture and add to cuvette
 2. Record OD600 and time.
 3. Repeat at least every 2 hours
-4. Plot and model!
+4. Plot and model! <br />
+
+### Alternative: plating serial dilutions in lieu of optical density
+![](https://microbeonline.com/wp-content/uploads/2016/10/Pour-Plate-Technique-Calculation.jpg)
 
 ***
 
@@ -172,6 +175,7 @@ https://swirlstats.com <br />
 https://rstudio.com/resources/cheatsheets <br />
 https://openstax.com  Great for troubleshooting! <br />
 http://www.statisticshowto.com/ <br />
+https://www.graphpad.com/quickcalcs/ <br />
 
 ### Data Visualization
 https://datavizcatalogue.com/ <br >
