@@ -72,7 +72,12 @@ Now, subtract this amount from 25 ml to see how much fresh media we should add.
 
 ## Part 3: Modeling growth
 
-### Getting started
+Literature: [Paper on microbial growth modeling](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Zwittering.pdf)
+
+### Parametric models using Excel
+[Notebook - file with download automatically](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Microbial-Growth-Spreadsheet.xlsx)
+
+### Python download for those interested in coding
 
 For this course, we will be using Jupyter notebooks and a version of python called Anaconda. Luckily Anaconda installs both Jupyter notebooks  and Python as defaults! For running Jupyter notebooks where we will evaluate python code and make figures, we will also need an internet browser such as Google Chrome (as long as it's not Internet Explorer). If needed, please download Google Chrome. 
 
@@ -82,9 +87,12 @@ For your system (i.e. Windows or Mac OS) download the appropriate version of Ana
 After downloading the graphical installer of Python 2.7, run the installer and follow its directions. 
 Anaconda (Python 2.7) along with Jupyter notebooks should now be installed on your computer. 
 
-Optional: [Intro to Jupyter notebooks guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html)
+[Intro to Jupyter notebooks guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html)<br />
 
-Literature: [Paper on microbial growth modeling](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Zwittering.pdf)
+[Intro to Microbial Growth Modeling Jupyter notebook](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Introduction%20and%20Modeling%20of%20Microbial%20Growth.ipynb)<br />
+[Test data in .csv format](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/test-data-noise-curves.csv)
+
+
 
 ***
 
@@ -107,10 +115,13 @@ Plates with antibiotics, stresses, and other halophiles spotted for zones of inh
 ### DIY growth media
 
 Everything you need to make growth medium from the grocery store
+[Halophile media recipe - file will download immediately](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Halophile_recipes.pdf)<br />
+
+[Christy's NCMNS recipe for homemade _Halobacterium salinarum_ medium](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/NCMNS_Activity_Growing%20Microbes.pdf)
 
 ***
 
-## Part 4: Conclusions and feedback
+## Part 5: Conclusions and feedback
 
 ### NC public schools scientific literacy goals 
 [link](http://www.ncpublicschools.org/curriculum/science/)<br />
@@ -153,12 +164,31 @@ Everything you need to make growth medium from the grocery store
 [Genetics and Evolution](https://cnx.org/contents/PhcFUBru@2.39:QhGQhr4x@7/Biological-Molecules)
 
 ### Teaching Resources for Microbiology
-http://microbiologyonline.org/teachers/resources
+http://microbiologyonline.org/teachers/resources <br />
+https://asm.org/index.php/in-the-classroom#teaching
+
+###Teaching Resources for R
+https://swirlstats.com <br />
+https://rstudio.com/resources/cheatsheets <br />
+https://openstax.com  Great for troubleshooting!
+
+### Data Visualization
+https://datavizcatalogue.com/ <br >
+https://towardsdatascience.com/big-data-information-visualization-techniques-f29150dea190
 
 ### Courses from MIT OPEN Courseware
 [Antibiotic resistance](https://ocw.mit.edu/courses/biology/7-345-the-war-on-superbugs-antibiotic-development-and-the-emergence-of-drug-resistant-bacteria-fall-2015/)<br />
 [Surviving extreme conditions](https://ocw.mit.edu/courses/biology/7-345-survival-in-extreme-conditions-the-bacterial-stress-response-fall-2010/)<br />
 [Virus-Host interactions](https://ocw.mit.edu/courses/biology/7-346-virus-host-interactions-in-infectious-diseases-spring-2013/)
+
+### Resources for laboratory equipment
+https://publiclab.org <br />
+https://cheapassscience.wordpress.com <br />
+https://diybio.org/ <br />
+
+**DIY Incubators:**<br />
+https://youtu.be/wTtLA8t4yZ4 <br />
+https://youtu.be/9FmUKuFGopg <br />
 
 ### Fun stuff
 [The scale of the universe](http://htwins.net/scale2/)<br />
