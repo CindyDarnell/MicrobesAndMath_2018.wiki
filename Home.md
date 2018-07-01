@@ -114,7 +114,7 @@ Plates with antibiotics, stresses, and other halophiles spotted for zones of inh
 
 ### DIY growth media
 
-Everything you need to make growth medium from the grocery store
+Everything you need to make growth medium from the grocery store <br />
 [Halophile media recipe - file will download immediately](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/Halophile_recipes.pdf)<br />
 
 [Christy's NCMNS recipe for homemade _Halobacterium salinarum_ medium](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/NCMNS_Activity_Growing%20Microbes.pdf)
@@ -167,7 +167,7 @@ Everything you need to make growth medium from the grocery store
 http://microbiologyonline.org/teachers/resources <br />
 https://asm.org/index.php/in-the-classroom#teaching
 
-###Teaching Resources for R
+###Teaching Resources for R <br />
 https://swirlstats.com <br />
 https://rstudio.com/resources/cheatsheets <br />
 https://openstax.com  Great for troubleshooting!
