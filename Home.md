@@ -69,7 +69,15 @@ Now, subtract this amount from 25 ml to see how much fresh media we should add.
 4. Plot and model! <br />
 
 ### Alternative: plating serial dilutions in lieu of optical density
-![](https://microbeonline.com/wp-content/uploads/2016/10/Pour-Plate-Technique-Calculation.jpg)
+![](https://microbeonline.com/wp-content/uploads/2016/10/Pour-Plate-Technique-Calculation.jpg) <br />
+
+### Example _Halobacterium salinarum_ growth curve
+[Excel file will download immediately](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/H_salinarum_growth_curve.xlsx)<br />
+
+I have included the approximate times I took samples on this file to help with planning future experiments. These cells were growing in rich media (see recipe above) at 42 degrees C in a shaking incubator at 225 rpm. <br />
+I also took samples for serial dilutions and plating at a subset of timepoints. The bottom graph shows the results of counting single colonies and calculating back to the original culture. Note that the majority of the curve correlates with the OD data, but there is a drop-off in number during stationary; this is likely the difference between biomass (all cells) detected by OD and actively dividing cells detected by plating. <br />
+<br />
+CFU = colony forming unit
 
 ***
 
