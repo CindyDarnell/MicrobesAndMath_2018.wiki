@@ -32,7 +32,7 @@
 
 ## Part 2: _Haloferax_ growth curve
 
-* Links to data will be here
+* [Excel data file - will download immediately](https://github.com/CindyDarnell/MicrobesAndMath_2018/raw/master/H_salinarum_growth_curve.xlsx)
 
 ### Experimental Design
 What variable are we testing? (e.g. genetic? nutrient? stress?)
